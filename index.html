@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habobshh | Memory Book</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="background-hearts">♡　✦　♡　✧　♡</div>
+
+  <main>
+    <section id="cover" class="screen active">
+      <div class="book-cover">
+        <div class="cover-decoration">✧</div>
+        <p class="small-title">A BOOK FULL OF LOVE & MEMORIES</p>
+        <h1>Memory Book</h1>
+        <div class="line"></div>
+        <p class="from">From Your Beloved Ones</p>
+        <h2>Habobshh</h2>
+        <p class="birthday">17 / 12 / 2009</p>
+        <button onclick="showScreen('choice')">Open Your Book ♡</button>
+        <div class="cover-bottom">Made with love, just for you</div>
+      </div>
+    </section>
+
+    <section id="choice" class="screen">
+      <div class="section-card">
+        <p class="eyebrow">YOUR SPECIAL BOOK</p>
+        <h1>Choose Your Memories</h1>
+        <p class="subtitle">What would you like to see first?</p>
+        <div class="choice-buttons">
+          <button onclick="selectType('photos')">♡ Photos</button>
+          <button onclick="selectType('videos')">✧ Videos</button>
+        </div>
+        <button class="back-button" onclick="showScreen('cover')">← Back</button>
+      </div>
+    </section>
+
+    <section id="people" class="screen">
+      <div class="section-card">
+        <p class="eyebrow">THE PEOPLE WHO LOVE YOU</p>
+        <h1>Choose a Friend</h1>
+        <p class="subtitle">Every person has a story with you.</p>
+        <div id="peopleList" class="people-list"></div>
+        <button class="back-button" onclick="showScreen('choice')">← Back</button>
+      </div>
+    </section>
+
+    <section id="album" class="screen">
+      <div class="album-header">
+        <p class="eyebrow">A LITTLE PIECE OF OUR HEART</p>
+        <h1 id="albumName"></h1>
+        <p id="albumType"></p>
+      </div>
+
+      <div class="open-book">
+        <div class="photo-page">
+          <div id="mediaContainer"></div>
+          <h3 id="mediaTitle"></h3>
+          <p id="mediaDate"></p>
+        </div>
+
+        <div class="letter-page">
+          <div class="paper-decoration">♡</div>
+          <p class="letter-label">A LETTER FOR YOU</p>
+          <h2 id="letterTitle"></h2>
+          <div class="letter-line"></div>
+          <p id="letterText"></p>
+          <div class="letter-signature">With love ♡</div>
+        </div>
+      </div>
+
+      <div class="navigation">
+        <button onclick="changePage(-1)">← Previous</button>
+        <span id="pageNumber"></span>
+        <button onclick="changePage(1)">Next →</button>
+      </div>
+
+      <button class="back-button" onclick="showScreen('people')">← Friends</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
